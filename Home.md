@@ -1,1 +1,1 @@
-D3.js example http://stone-book.hatenablog.com/entry/2016/11/26/010822
+D3.js example (audio visualizer) http://stone-book.hatenablog.com/entry/2016/11/26/010822
